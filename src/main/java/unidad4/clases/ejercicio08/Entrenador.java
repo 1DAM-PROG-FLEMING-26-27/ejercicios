@@ -54,7 +54,7 @@ public class Entrenador {
 		return coleccionPokemons.size();
 	}
 	
-	public void ejecutarTurno(Pokemon.Tipos t) {
+	public void combatir(Pokemon.Tipos t) {
 		boolean ganarTurno = false;
 		
 		for(Pokemon p : coleccionPokemons) {
@@ -74,5 +74,10 @@ public class Entrenador {
 				}
 			}
 		}
+	}
+	
+	@Override
+	public String toString() {
+		return nombre + " " + insignias + " " + coleccionPokemons.size();
 	}
 }
