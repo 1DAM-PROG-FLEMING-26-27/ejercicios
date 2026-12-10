@@ -14,8 +14,10 @@ public class Torneo {
 				entrenador = e;
 				break;
 			}
-		if (entrenador == null)
+		if (entrenador == null) {
 			entrenador = new Entrenador(nombreEntrenador);
+			participantes.add(entrenador);
+		}
 		if (entrenador.getPokemon(nombrePokemon) != null)
 				return false;
 		entrenador.capturarPokemon(new Pokemon(nombrePokemon, salud, tipo));
